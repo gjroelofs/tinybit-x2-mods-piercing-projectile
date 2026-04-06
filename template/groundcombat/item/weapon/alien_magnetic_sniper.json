@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "xenonauts-:-GC-::-item/weapon/alien_magnetic_sniper.json",
+            "$t": "ar_Template"
+        },
+        "Name": "alien_magnetic_sniper",
+        "_components": [
+            { "_min": 0.0, "_val": 0.75, "_max": 1.0, "$type": "TinyBit.PiercingProjectile.Components.PiercingRate" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

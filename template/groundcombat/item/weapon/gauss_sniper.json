@@ -1,0 +1,12 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": { "$content": "xenonauts-:-GC-::-item/weapon/gauss_sniper.json", "$t": "ar_Template" },
+        "Name": "gauss_sniper",
+        "_components": [
+            { "_min": 0.0, "_val": 1.00, "_max": 1.0, "$type": "TinyBit.PiercingProjectile.Components.PiercingRate" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

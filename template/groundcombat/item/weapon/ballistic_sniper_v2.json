@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "xenonauts-:-GC-::-item/weapon/ballistic_sniper_v2.json",
+            "$t": "ar_Template"
+        },
+        "Name": "ballistic_sniper_v2",
+        "_components": [
+            { "_min": 0.0, "_val": 0.50, "_max": 1.0, "$type": "TinyBit.PiercingProjectile.Components.PiercingRate" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

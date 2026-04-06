@@ -1,0 +1,13 @@
+{
+    "version": "0.0.4",
+    "asset": {
+        "Name": "Piercing Projectile",
+        "UID": "e7b2a4d1-5f38-4c91-a0e6-9d3c8b1f7a2e",
+        "Description": "Adds a piercing mechanic to projectiles. Weapons with a PiercingRate component continue through targets, dealing reduced damage to each entity in their path. AP ammo reduces damage falloff per pierce.",
+        "Author": "Tiny Bit",
+        "Tags": ["Balance", "Mod"],
+        "Version": "1.0.0",
+        "$type": "Common.Content.DataStructures.ContentPackManifest"
+    },
+    "$type": "Common.Content.DataStructures.VersionedAsset"
+}
